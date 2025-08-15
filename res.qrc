@@ -1,0 +1,28 @@
+<RCC>
+    <qresource prefix="/">
+        <file>C:/Users/97025/Desktop/ICONs/check.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/disk.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/FACE01.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/FACE02.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/FACE03.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/FACE04.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/FACE05.webp</file>
+        <file>C:/Users/97025/Desktop/ICONs/ICON08.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/IMG01.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/IMG02.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/IMG03.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/IMG04.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/IMG05.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/IMG06.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/LE.webp</file>
+        <file>C:/Users/97025/Desktop/ICONs/moneyBox.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/POINT06.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/POINT07.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/REWARDING.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/sun.webp</file>
+        <file>C:/Users/97025/Desktop/ICONs/tool.png</file>
+        <file>C:/Users/97025/Desktop/ICONs/trash.webp</file>
+        <file>C:/Users/97025/Desktop/ICONs/watch.png</file>
+        <file>style/style.qss</file>
+    </qresource>
+</RCC>
