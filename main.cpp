@@ -2,17 +2,22 @@
 
 #include <QApplication>
 #include <QFile>
+#include "databasemanager.h"
 
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
+
+    // 初始化数据库
+    DataBaseManager::instance();
+
     QFile styleFile(":/style/style.qss");
-    if(styleFile.open(QFile::ReadOnly)){
-        QString stylesheet=QString(styleFile.readAll());
+    if (styleFile.open(QFile::ReadOnly)) {
+        QString stylesheet = QString(styleFile.readAll());
         a.setStyleSheet(stylesheet);
         styleFile.close();
-    }else{
-        qWarning()<<"Failed to load stylesheet:"<<styleFile.errorString();
+    } else {
+        qWarning() << "Failed to load stylesheet:" << styleFile.errorString();
     }
 
     MainWindow w;
