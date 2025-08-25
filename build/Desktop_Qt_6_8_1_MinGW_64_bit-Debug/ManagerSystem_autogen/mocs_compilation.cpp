@@ -2,3 +2,4 @@
 #include "EWIEGA46WW/moc_databasemanager.cpp"
 #include "EWIEGA46WW/moc_mainwindow.cpp"
 #include "EWIEGA46WW/moc_studentinfowidget.cpp"
+#include "EWIEGA46WW/moc_tableDelegates.cpp"

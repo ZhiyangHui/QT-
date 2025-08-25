@@ -27,6 +27,7 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         style/style.qss
         databasemanager.h databasemanager.cpp
         studentinfowidget.h studentinfowidget.cpp studentinfowidget.ui
+        tableDelegates.h
 
     )
 # Define target properties for Android with Qt 6 as:

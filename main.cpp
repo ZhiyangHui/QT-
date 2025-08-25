@@ -20,6 +20,10 @@ int main(int argc, char *argv[])
         qWarning() << "Failed to load stylesheet:" << styleFile.errorString();
     }
 
+    qDebug() << ":/arrow.svg exists?" << QFile(":/arrow.svg").exists();
+    qDebug() << ":/icons/arrow.svg exists?" << QFile(":/icons/arrow.svg").exists();
+    qDebug() << QFile(":/style/style.qss").exists();
+
     MainWindow w;
     w.show();
     return a.exec();

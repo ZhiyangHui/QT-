@@ -23,6 +23,7 @@
 #include <QBuffer>
 #include <QIODevice>
 #include <QMessageBox>
+#include "tableDelegates.h"
 
 namespace Ui {
 class StudentInfoWidget;
@@ -39,6 +40,10 @@ public:
 
 private slots:
     void on_btnAdd_clicked();
+
+    void on_btnDeleteItem_clicked();
+
+    void on_btnDeleteLine_clicked();
 
 private:
     QByteArray photoData;
