@@ -21,6 +21,8 @@
 #include <QtWidgets/QToolButton>
 #include <QtWidgets/QVBoxLayout>
 #include <QtWidgets/QWidget>
+#include <financialwidget.h>
+#include <schedulewidget.h>
 #include <studentinfowidget.h>
 
 QT_BEGIN_NAMESPACE
@@ -45,10 +47,8 @@ public:
     QSpacerItem *verticalSpacer;
     QStackedWidget *stackedWidget;
     StudentInfoWidget *pageStudentInfo;
-    QWidget *pageSchedule;
-    QPushButton *pushButton_2;
-    QWidget *pageFinance;
-    QPushButton *pushButton_3;
+    ScheduleWidget *pageSchedule;
+    FinancialWidget *pageFinance;
     QWidget *pageHonor;
     QPushButton *pushButton_4;
     QWidget *pageSysyemSetting;
@@ -59,7 +59,8 @@ public:
     {
         if (MainWindow->objectName().isEmpty())
             MainWindow->setObjectName("MainWindow");
-        MainWindow->resize(1050, 600);
+        MainWindow->resize(1100, 600);
+        MainWindow->setMinimumSize(QSize(1100, 0));
         QIcon icon;
         icon.addFile(QString::fromUtf8(":/C:/Users/97025/Desktop/ICONs/LE.webp"), QSize(), QIcon::Mode::Normal, QIcon::State::Off);
         MainWindow->setWindowIcon(icon);
@@ -156,20 +157,15 @@ public:
 
         stackedWidget = new QStackedWidget(centralwidget);
         stackedWidget->setObjectName("stackedWidget");
+        stackedWidget->setMinimumSize(QSize(0, 0));
         pageStudentInfo = new StudentInfoWidget();
         pageStudentInfo->setObjectName("pageStudentInfo");
         stackedWidget->addWidget(pageStudentInfo);
-        pageSchedule = new QWidget();
+        pageSchedule = new ScheduleWidget();
         pageSchedule->setObjectName("pageSchedule");
-        pushButton_2 = new QPushButton(pageSchedule);
-        pushButton_2->setObjectName("pushButton_2");
-        pushButton_2->setGeometry(QRect(230, 220, 80, 21));
         stackedWidget->addWidget(pageSchedule);
-        pageFinance = new QWidget();
+        pageFinance = new FinancialWidget();
         pageFinance->setObjectName("pageFinance");
-        pushButton_3 = new QPushButton(pageFinance);
-        pushButton_3->setObjectName("pushButton_3");
-        pushButton_3->setGeometry(QRect(260, 250, 80, 21));
         stackedWidget->addWidget(pageFinance);
         pageHonor = new QWidget();
         pageHonor->setObjectName("pageHonor");
@@ -193,7 +189,7 @@ public:
 
         retranslateUi(MainWindow);
 
-        stackedWidget->setCurrentIndex(0);
+        stackedWidget->setCurrentIndex(2);
 
 
         QMetaObject::connectSlotsByName(MainWindow);
@@ -207,8 +203,6 @@ public:
         btnFinanace->setText(QCoreApplication::translate("MainWindow", "\350\264\242\345\212\241", nullptr));
         btnHonor->setText(QCoreApplication::translate("MainWindow", "\350\215\243\350\252\211\345\242\231", nullptr));
         btnSystemSetting->setText(QCoreApplication::translate("MainWindow", "\347\263\273\347\273\237\350\256\276\347\275\256", nullptr));
-        pushButton_2->setText(QCoreApplication::translate("MainWindow", "1", nullptr));
-        pushButton_3->setText(QCoreApplication::translate("MainWindow", "2", nullptr));
         pushButton_4->setText(QCoreApplication::translate("MainWindow", "3", nullptr));
         pushButton_5->setText(QCoreApplication::translate("MainWindow", "4", nullptr));
     } // retranslateUi

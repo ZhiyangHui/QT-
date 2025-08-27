@@ -30,6 +30,7 @@ class StudentInfoWidget;
 }
 
 class QGroupBox;
+class QTableWidgetItem;
 class StudentInfoWidget : public QWidget
 {
     Q_OBJECT
@@ -45,6 +46,8 @@ private slots:
 
     void on_btnDeleteLine_clicked();
 
+    void handleItemChanged(QTableWidgetItem* item);
+
 private:
     QByteArray photoData;
     QGroupBox *createFormGroup();
@@ -52,6 +55,7 @@ private:
     void handleDialogAccepted(QGroupBox *formGroup,QGroupBox *photoGroup);
     Ui::StudentInfoWidget *ui;
     void refreshTable();
+
 };
 
 #endif // STUDENTINFOWIDGET_H

@@ -63,6 +63,7 @@ public:
         if (tableWidget->rowCount() < 1)
             tableWidget->setRowCount(1);
         tableWidget->setObjectName("tableWidget");
+        tableWidget->setMinimumSize(QSize(800, 0));
 
         horizontalLayout->addWidget(tableWidget);
 
