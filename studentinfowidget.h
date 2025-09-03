@@ -50,6 +50,8 @@ private slots:
 
 private:
     QByteArray photoData;
+
+    void browseDatabasePath();
     QGroupBox *createFormGroup();
     QGroupBox *createPhotoGroup();
     void handleDialogAccepted(QGroupBox *formGroup,QGroupBox *photoGroup);

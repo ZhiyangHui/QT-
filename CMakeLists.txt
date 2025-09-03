@@ -30,6 +30,10 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         tableDelegates.h
         schedulewidget.h schedulewidget.cpp schedulewidget.ui
         financialwidget.h financialwidget.cpp financialwidget.ui
+        honorwallwidget.h honorwallwidget.cpp honorwallwidget.ui
+        settings.h settings.cpp
+        logindialog.h logindialog.cpp logindialog.ui
+        systemsettingwidget.h systemsettingwidget.cpp systemsettingwidget.ui
 
     )
 # Define target properties for Android with Qt 6 as:

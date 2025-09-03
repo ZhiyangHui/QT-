@@ -7,6 +7,7 @@ MainWindow::MainWindow(QWidget *parent)
     , ui(new Ui::MainWindow)
 {
     ui->setupUi(this);
+    setWindowIcon(QIcon("C:/Users/97025/Desktop/ICONs/le.png"));
     QButtonGroup *btnGp=new QButtonGroup(this);
     btnGp->addButton(ui->btnStudnetInfo,0);
     btnGp->addButton(ui->btnSchedule,1);
